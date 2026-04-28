@@ -10,9 +10,19 @@ cd "$DIR"
 USER="${1:-}"
 REPO="${2:-}"
 
+# 單一參數「帳號/倉庫」：例 ./connect-and-push.sh areskin/kinyaocl-appstore-support
+if [[ -n "$USER" && -z "$REPO" && "$USER" == */* ]]; then
+  REPO="${USER#*/}"
+  USER="${USER%%/*}"
+fi
+
 if [[ -z "$USER" || -z "$REPO" ]]; then
-  echo "用法: $0 <GitHub使用者名稱> <倉庫名稱>"
-  echo "例:   $0 myusername kinyaocl-appstore-support"
+  echo "用法（二擇一）："
+  echo "  $0 <GitHub使用者名稱> <倉庫名稱>"
+  echo "  $0 <GitHub使用者名稱>/<倉庫名稱>"
+  echo "例:"
+  echo "  $0 areskin kinyaocl-appstore-support"
+  echo "  $0 areskin/kinyaocl-appstore-support"
   exit 1
 fi
 
