@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>技術支援｜建堯租賃管理系統</title>
+  <meta name="description" content="建堯租賃管理系統 App 技術支援與聯絡方式" />
+  <style>
+    :root {
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --link: #0071e3;
+      --bg: #fbfbfd;
+      --card: #fff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.5;
+      color: var(--text);
+      background: var(--bg);
+      padding: 24px 20px 48px;
+    }
+    .wrap { max-width: 560px; margin: 0 auto; }
+    h1 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin: 0 0 8px;
+      letter-spacing: -0.02em;
+    }
+    .sub {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 28px;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 20px 22px;
+      box-shadow: 0 1px 3px rgba(0,0,0,.06);
+      margin-bottom: 20px;
+    }
+    h2 {
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin: 0 0 12px;
+    }
+    p { margin: 0 0 12px; }
+    p:last-child { margin-bottom: 0; }
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 32px;
+      font-size: 0.85rem;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>技術支援</h1>
+    <p class="sub">建堯租賃管理系統（機構租賃管理）</p>
+
+    <div class="card">
+      <h2>聯絡我們</h2>
+      <p>如有登入、同步或操作問題，歡迎來信或致電，我們將於辦公時間內回覆。</p>
+      <p><strong>電郵：</strong> <a href="mailto:kinyaocl@gmail.com">kinyaocl@gmail.com</a></p>
+      <p><strong>電話：</strong> <a href="tel:+85262273453">+852 6227 3453</a></p>
+      <p><strong>辦公時間：</strong> 星期一至五 上午九時至下午六時（例假日除外）</p>
+    </div>
+
+    <div class="card">
+      <h2>常見說明</h2>
+      <p>本 App 須使用貴機構所核發之帳號登入。若忘記密碼或帳號無法使用，請聯絡貴機構系統管理員或使用上方聯絡方式洽本公司技術支援。</p>
+      <p>使用本 App 即表示您同意依貴機構與本公司之相關政策處理業務資料。</p>
+    </div>
+
+    <footer>
+      © <span id="y"></span> 建堯顧問有限公司
+    </footer>
+  </div>
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
