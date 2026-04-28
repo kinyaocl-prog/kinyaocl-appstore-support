@@ -1,0 +1,41 @@
+你問「可以幫我處理嗎」—我無法代你登入 GitHub，但本資料夾已做好 git 初次提交，你只要照下面做約 5～10 分鐘即可完成 HTTPS 上線。
+
+────────────────────────────────────────
+步驟 1：在 GitHub 網頁建立「空白」公開倉庫
+────────────────────────────────────────
+1. 登入 https://github.com → 右上角 + → New repository
+2. Repository name 例：kinyaocl-appstore-support（可自訂）
+3. 設為 Public
+4. 不要勾選 Add a README、.gitignore、license（保持完全空白）
+5. 建立 Create repository
+
+────────────────────────────────────────
+步驟 2：在本機終端機執行（把 YOURNAME 與 REPO 改成你的）
+────────────────────────────────────────
+cd "/Users/areskin/Library/Mobile Documents/com~apple~CloudDocs/15:4:26/kinyaocl/web/appstore-support"
+
+git remote add origin https://github.com/YOURNAME/REPO.git
+git branch -M main
+git push -u origin main
+
+（若提示登入：依 GitHub 現在要求用 Personal Access Token 或 GitHub Desktop／SSH。）
+
+────────────────────────────────────────
+步驟 3：開啟 GitHub Pages
+────────────────────────────────────────
+該 repo → Settings → Pages → Build and deployment：
+  Source: Deploy from a branch
+  Branch: main，資料夾 / (root) → Save
+
+約 1～5 分鐘後，Pages 會顯示網址，形如：
+  https://YOURNAME.github.io/REPO/
+
+────────────────────────────────────────
+步驟 4：App Store Connect
+────────────────────────────────────────
+「技術支援 URL」填上一步的 https 網址（用無痕視窗先開一次確認無 404）。
+
+────────────────────────────────────────
+若已跑過 git init 但出錯
+────────────────────────────────────────
+可刪除本資料夾內 .git 後，請技術人員重新：git init && git add index.html .gitignore && git commit -m "Support page"
