@@ -1,4 +1,4 @@
-你問「可以幫我處理嗎」—我無法代你登入 GitHub，但本資料夾已做好 git 初次提交，你只要照下面做約 5～10 分鐘即可完成 HTTPS 上線。
+你問「可以幫我處理嗎」—我無法代你登入 GitHub：步驟 2 的 git push 必須在你電腦上完成（瀏覽器或 Token），沒有人能替你輸入密碼。本資料夾已做好 git 提交並附 ./connect-and-push.sh，你只要完成步驟 1 後在終端機帶入「帳號＋倉庫名」執行即可。
 
 ────────────────────────────────────────
 步驟 1：在 GitHub 網頁建立「空白」公開倉庫
@@ -12,6 +12,13 @@
 ────────────────────────────────────────
 步驟 2：在本機終端機執行（把 YOURNAME 與 REPO 改成你的）
 ────────────────────────────────────────
+方式 A（推薦）：用腳本（須已在 GitHub 建好空白公開倉庫）
+
+cd "/Users/areskin/Library/Mobile Documents/com~apple~CloudDocs/15:4:26/kinyaocl/web/appstore-support"
+./connect-and-push.sh YOURNAME REPO
+
+方式 B：手動指令
+
 cd "/Users/areskin/Library/Mobile Documents/com~apple~CloudDocs/15:4:26/kinyaocl/web/appstore-support"
 
 git remote add origin https://github.com/YOURNAME/REPO.git
